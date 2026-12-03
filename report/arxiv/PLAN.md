@@ -14,9 +14,10 @@ Key: `[ ]` to do · `[x]` done.
   - The snapshot still says "8--13" where the PDF says "7–19%". It also lacks the PDF's "falls short of the margin"
     sentence.
 - [x] **The build check (Dec 3).** The source builds with latexmk and MiKTeX to 14 pages. The main text (pages 1 to 8)
-      matches the submitted PDF word for word and pixel for pixel. The only differences are 6 edits made after the
-      submission, which point file paths to the team repository (Code and Data, Appendix B, Appendix D). Method and
-      outputs: `report/arxiv/base_check/`.
+      has the same words and the same figures as the submitted PDF. Rendered pixels match on pages 1 to 3 and differ by
+      at most 2 of 255 on pages 4 to 8. The only wording differences are 6 edits made after the submission, which point
+      file paths to the team repository (Code and Data, Appendix B, Appendix D). Method and outputs:
+      `report/arxiv/base_check/`.
 - **How we edit.** Every editing round is one commit in this repository, so each change can be compared and undone. The
   Overleaf project shows the latest round, so the team can read it.
 

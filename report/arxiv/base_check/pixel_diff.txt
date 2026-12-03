@@ -1,14 +1,15 @@
-page 1: 0.000% pixels differ; images A=0 B=0; same fonts
-page 2: 0.000% pixels differ; images A=0 B=0; same fonts
-page 3: 0.000% pixels differ; images A=0 B=0; same fonts
-page 4: 0.000% pixels differ; images A=0 B=0; same fonts
-page 5: 0.000% pixels differ; images A=0 B=0; same fonts
-page 6: 0.000% pixels differ; images A=0 B=0; same fonts
-page 7: 0.000% pixels differ; images A=0 B=0; same fonts
-page 8: 0.000% pixels differ; images A=0 B=0; same fonts
-page 9: 14.026% pixels differ; images A=0 B=0; same fonts
-page 10: 0.000% pixels differ; images A=0 B=0; same fonts
-page 11: 10.925% pixels differ; images A=0 B=0; same fonts
-page 12: 18.366% pixels differ; images A=0 B=0; fonts A=['CMMI10', 'CMR10', 'CMSY10', 'OldStandard-Bold', 'OldStandard-Italic', 'OldStandard-Regular', 'SFIT1095', 'SFTT1095'] B=['CMMI10', 'CMR10', 'CMSY10', 'OldStandard-Bold', 'OldStandard-Italic', 'OldStandard-Regular', 'SFIT1095']
-page 13: 18.020% pixels differ; images A=0 B=0; fonts A=['OldStandard-Regular', 'SFTT1095'] B=['OldStandard-Bold', 'OldStandard-Regular', 'SFTT1095']
-page 14: 9.269% pixels differ; images A=0 B=0; same fonts
+dpi=72; a pixel differs if any RGB channel differs (no tolerance)
+page 1: identical, 0 of 484704 pixels differ; same fonts
+page 2: identical, 0 of 484704 pixels differ; same fonts
+page 3: identical, 0 of 484704 pixels differ; same fonts
+page 4: differs, 42839 of 484704 pixels differ; same fonts
+page 5: differs, 41903 of 484704 pixels differ; same fonts
+page 6: differs, 43957 of 484704 pixels differ; same fonts
+page 7: differs, 38755 of 484704 pixels differ; same fonts
+page 8: differs, 41913 of 484704 pixels differ; same fonts
+page 9: differs, 93556 of 484704 pixels differ; same fonts
+page 10: identical, 0 of 484704 pixels differ; same fonts
+page 11: differs, 84014 of 484704 pixels differ; same fonts
+page 12: differs, 122733 of 484704 pixels differ; fonts A=['CMMI10', 'CMR10', 'CMSY10', 'OldStandard-Bold', 'OldStandard-Italic', 'OldStandard-Regular', 'SFIT1095', 'SFTT1095'] B=['CMMI10', 'CMR10', 'CMSY10', 'OldStandard-Bold', 'OldStandard-Italic', 'OldStandard-Regular', 'SFIT1095']
+page 13: differs, 112414 of 484704 pixels differ; fonts A=['OldStandard-Regular', 'SFTT1095'] B=['OldStandard-Bold', 'OldStandard-Regular', 'SFTT1095']
+page 14: differs, 59169 of 484704 pixels differ; same fonts

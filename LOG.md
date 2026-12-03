@@ -284,3 +284,7 @@ Format: `YYYY-MM-DD HH:MM ET · who · what was run (command or experiment) · r
   - The only differences are 6 edits made to the live project after the submission, each pointing a file path to the team repository (Code and Data, Appendix B, Appendix D).
   - Local build fix: `initexmf --mkmaps`, so MiKTeX uses the cm-super Type 1 fonts instead of bitmap fonts.
   Why: start the arXiv edits from the newest source, checked against what was submitted.
+- 2026-12-03 00:45 ET · Alfredo (with Claude Code) · CORRECTION to the 00:42 entry, no runs. Its "pixel for pixel" claim was wrong: `pdf_pixel_diff.py` ignored channel differences of 32 or less. Codex's pre-push review caught it before the push.
+  - With no tolerance: pages 1 to 3 and 10 render identically. Pages 4 to 8 differ by 1 or 2 of 255 in one channel on about 40,000 of 484,704 pixels each, with the same words and byte-identical figure streams (`report/arxiv/base_check/page_detail.txt`).
+  - The submitted PDF was made by pdfTeX 1.40.27 (Overleaf), ours by MiKTeX pdfTeX 1.40.28. We did not trace the small differences further.
+  Why: keep the record exact.
