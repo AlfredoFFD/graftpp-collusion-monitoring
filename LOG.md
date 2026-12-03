@@ -271,3 +271,11 @@ Format: `YYYY-MM-DD HH:MM ET · who · what was run (command or experiment) · r
     - Retest of the Oct 25 Qwen scores: flag agreement 1.000.
     - Unreadable replies: 15 of 9232.
   - **Cost:** Modal $7.04 plus Nebius about $4.28, about $11.3 in total.
+- 2026-12-02 21:58 ET · Alfredo (with Claude Code) · ARXIV REVISION STARTED, no runs. The team agreed today that Alfredo leads the arXiv version, which will be more complete than the sprint submission. The plan is `report/arxiv/PLAN.md`:
+  - base it on the live sprint Overleaf source, because the submitted PDF is newer than our 02:24 Oct 26 snapshot;
+  - apply the 5 claim fixes, of the 7 drafted on Oct 26, that are still missing from the submitted PDF (checked against the PDF today);
+  - reword the central claim: message flags and prices can move apart in either direction;
+  - add the Oct 27 audit tests and the isolated-seller control;
+  - add a reasoning-text classifier, to separate activations from access to the reasoning;
+  - run the checks before posting.
+  Why: start the arXiv version from a written, checkable list.
