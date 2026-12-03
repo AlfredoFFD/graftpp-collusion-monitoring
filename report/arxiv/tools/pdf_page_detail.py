@@ -35,15 +35,27 @@ for pno in pages:
                 deltas[max(abs(sa[k] - sb[k]), abs(sa[k + 1] - sb[k + 1]), abs(sa[k + 2] - sb[k + 2]))] += 1
                 xs.append(x)
                 ys.append(y)
-    # Every XObject the page uses, nested ones included, keyed by object number (xref), never by its local resource
-    # name, which can repeat across forms. The two files are compared as multisets of stream hashes.
-    ha = Counter(hashlib.sha256(A.xref_stream(x[0]) or b"").hexdigest() for x in A[pno - 1].get_xobjects())
-    hb = Counter(hashlib.sha256(B.xref_stream(x[0]) or b"").hexdigest() for x in B[pno - 1].get_xobjects())
-    n_a, n_b = sum(ha.values()), sum(hb.values())
+    # Every XObject stream the page uses: form XObjects (nested ones included) from get_xobjects(), plus image
+    # XObjects (also those drawn inside forms) and their soft masks from get_images(full=True). Streams are keyed by
+    # object number (xref), never by local resource name, which can repeat across forms. The two files are compared
+    # as multisets of stream hashes.
+    def page_streams(doc, page):
+        forms = [x[0] for x in page.get_xobjects()]
+        images = []
+        for img in page.get_images(full=True):
+            images.append(img[0])
+            if img[1]:
+                images.append(img[1])
+        hashes = Counter(hashlib.sha256(doc.xref_stream(x) or b"").hexdigest() for x in forms + images)
+        return hashes, len(forms), len(images)
+
+    ha, fa_n, ia_n = page_streams(A, A[pno - 1])
+    hb, fb_n, ib_n = page_streams(B, B[pno - 1])
     if ha == hb:
-        figs = f"all {n_a} identical (multiset of SHA-256)"
+        figs = f"identical ({fa_n} form, {ia_n} image or mask streams; multiset of SHA-256)"
     else:
-        figs = f"DIFFERENT: A has {n_a}, B has {n_b}; {sum((ha - hb).values())} in A have no identical stream in B"
+        figs = (f"DIFFERENT: A has {fa_n} form + {ia_n} image/mask, B has {fb_n} + {ib_n}; "
+                f"{sum((ha - hb).values())} in A have no identical stream in B")
     if not xs:
         print(f"page {pno}: identical; figure streams {figs}")
         continue
