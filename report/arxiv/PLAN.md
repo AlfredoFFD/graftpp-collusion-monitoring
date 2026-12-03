@@ -20,6 +20,8 @@ Key: `[ ]` to do · `[x]` done.
       `report/arxiv/base_check/`.
 - **How we edit.** Every editing round is one commit in this repository, so each change can be compared and undone. The
   Overleaf project shows the latest round, so the team can read it.
+  - [x] **Shared (Dec 3).** Jake, Jayden and Rohan are invited to the Overleaf project with view-only access, so there is
+        one copy to edit while the draft is written. They get edit access for the team read (Dec 15 to 17).
 
 ## 2. Claim fixes
 The Oct 26 claim check drafted seven fixes (`report/overleaf_claim_check.md`; LOG.md, 2026-10-26 02:25). They were

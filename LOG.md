@@ -288,3 +288,5 @@ Format: `YYYY-MM-DD HH:MM ET · who · what was run (command or experiment) · r
   - With no tolerance: pages 1 to 3 and 10 render identically. Pages 4 to 8 differ by 1 or 2 of 255 in one channel on about 40,000 of 484,704 pixels each, with the same words and byte-identical figure streams (`report/arxiv/base_check/page_detail.txt`).
   - The submitted PDF was made by pdfTeX 1.40.27 (Overleaf), ours by MiKTeX pdfTeX 1.40.28. We did not trace the small differences further.
   Why: keep the record exact.
+- 2026-12-03 18:58 ET · Alfredo (with Claude Code) · OVERLEAF SHARED, no runs. At Alfredo's go, Jake, Jayden and Rohan were invited to the "GRAFT++ arXiv" Overleaf project as viewers. They get edit access for the team read (Dec 15 to 17).
+  Why: the team can read each editing round while edits stay in one place, this repository.
