@@ -279,3 +279,8 @@ Format: `YYYY-MM-DD HH:MM ET · who · what was run (command or experiment) · r
   - add a reasoning-text classifier, to separate activations from access to the reasoning;
   - run the checks before posting.
   Why: start the arXiv version from a written, checkable list.
+- 2026-12-03 00:42 ET · Alfredo (with Claude Code) · ARXIV BASE IMPORTED, no runs. At Alfredo's go, the live sprint Overleaf project was copied into a new Overleaf project, "GRAFT++ arXiv", and its source zip (18 files, SHA-256 `e891f957…`) is committed unchanged in `report/arxiv/source/`.
+  - Build check: `report/arxiv/base_check/` (README, `text_diff.txt`, `pixel_diff.txt`; tools in `report/arxiv/tools/`). The build has 14 pages. Pages 1 to 8 match the submitted PDF (`sprint_submission_2026-10-26.pdf`, SHA-256 `589dbeff…`, the report Apart links) word for word and pixel for pixel at 72 dpi.
+  - The only differences are 6 edits made to the live project after the submission, each pointing a file path to the team repository (Code and Data, Appendix B, Appendix D).
+  - Local build fix: `initexmf --mkmaps`, so MiKTeX uses the cm-super Type 1 fonts instead of bitmap fonts.
+  Why: start the arXiv edits from the newest source, checked against what was submitted.

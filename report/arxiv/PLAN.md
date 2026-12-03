@@ -7,14 +7,18 @@ repository.
 Key: `[ ]` to do · `[x]` done.
 
 ## 1. Base
-- [ ] Download the live sprint Overleaf source (all files). Commit it unchanged to `report/arxiv/` as "sprint source as
-      submitted".
+- [x] **The source (Dec 3).** The live sprint Overleaf project was copied into a new Overleaf project, "GRAFT++ arXiv".
+      Its source is committed unchanged in `report/arxiv/source/` (18 files).
   - Why: the submitted PDF is newer than our last snapshot
     (`report/overleaf-snapshots/overleaf_version2_snapshot_2026-10-26_0224ET.tex`).
   - The snapshot still says "8--13" where the PDF says "7–19%". It also lacks the PDF's "falls short of the margin"
     sentence.
-- [ ] Build it locally (MiKTeX and latexmk are installed). Check that it matches the submitted PDF before any edit.
-- After that, every editing round is one commit, so each change can be compared and undone.
+- [x] **The build check (Dec 3).** The source builds with latexmk and MiKTeX to 14 pages. The main text (pages 1 to 8)
+      matches the submitted PDF word for word and pixel for pixel. The only differences are 6 edits made after the
+      submission, which point file paths to the team repository (Code and Data, Appendix B, Appendix D). Method and
+      outputs: `report/arxiv/base_check/`.
+- **How we edit.** Every editing round is one commit in this repository, so each change can be compared and undone. The
+  Overleaf project shows the latest round, so the team can read it.
 
 ## 2. Claim fixes
 The Oct 26 claim check drafted seven fixes (`report/overleaf_claim_check.md`; LOG.md, 2026-10-26 02:25). They were

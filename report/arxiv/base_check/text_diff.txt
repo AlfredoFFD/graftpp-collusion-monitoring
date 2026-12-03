@@ -1,0 +1,31 @@
+pages: A=14 B=14
+words per page A: [397, 673, 728, 555, 624, 636, 599, 501, 485, 648, 586, 569, 511, 234]
+words per page B: [397, 673, 728, 555, 624, 636, 599, 501, 491, 648, 575, 566, 529, 276]
+total words: A=7746 B=7798
+similarity ratio: 0.9960
+
+[1] replace @A4780: ...starter code of the sprint, which
+   A: double_auction/provenance/PREEXISTING.md
+   B: PREEXISTING.md in the team repository (and graftpp/double_auction/provenance/PREEXISTING.md)
+
+[2] replace @A6011: ...data and the analysis are in
+   A: results/negotiation_test/
+   B: results/hawthorne_negotiation/ in the team repository, and under graftpp/results/negotiation_test/
+
+[3] insert @A6894: ...comes from a file in the
+   A: 
+   B: team repository (github.com/AlfredoFFD/graftpp-collusion-monitoring), whose PAPER_SOURCES.md maps every path below to its current location; the
+
+[4] replace @A6895: ...from a file in the code
+   A: repository.
+   B: repository’s own files are under graftpp/.
+
+[5] replace @A6929: ...regenerates the training pools. Double auction:
+   A: double_auction/results/
+   B: results/ in the team repository, frozen at tag results-freeze (a copy also sits under graftpp/double_auction/results/)
+
+[6] replace @A6940: ...thinking_scan.md, thinking_judge.md, jspace_thinking_join.md). Repeated negotiation test:
+   A: results/negotiation_test/summary.json.
+   B: results/hawthorne_negotiation/summary.json in the team repository (also graftpp/results/negotiation_test/summary.json).
+
+changed spans: 6
