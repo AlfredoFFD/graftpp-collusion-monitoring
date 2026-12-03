@@ -16,8 +16,14 @@ A, B = pymupdf.open(a_path), pymupdf.open(b_path)
 print(f"producer A: {A.metadata.get('producer')} | producer B: {B.metadata.get('producer')}")
 scale = 72.0 / dpi
 for pno in pages:
+    if pno < 1 or pno > len(A) or pno > len(B):
+        print(f"page {pno}: not in both files (A has {len(A)} pages, B has {len(B)})")
+        continue
     pa = A[pno - 1].get_pixmap(dpi=dpi, colorspace=pymupdf.csRGB, alpha=False)
     pb = B[pno - 1].get_pixmap(dpi=dpi, colorspace=pymupdf.csRGB, alpha=False)
+    if (pa.width, pa.height) != (pb.width, pb.height):
+        print(f"page {pno}: size differs {pa.width}x{pa.height} vs {pb.width}x{pb.height}")
+        continue
     w, h = pa.width, pa.height
     sa, sb = pa.samples, pb.samples
     xs, ys, deltas = [], [], Counter()
