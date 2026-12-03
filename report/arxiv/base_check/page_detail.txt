@@ -1,9 +1,9 @@
 producer A: pdfTeX-1.40.27 | producer B: MiKTeX pdfTeX-1.40.28
-page 1: identical; figure streams []
-page 2: identical; figure streams []
-page 3: identical; figure streams []
-page 4: 42839 px differ; bbox (pt) (57.0, 50.0, 555.0, 726.0); largest channel difference 2; histogram {1: 42329, 2: 510}; figure streams ['Im1=identical']
-page 5: 41903 px differ; bbox (pt) (57.0, 50.0, 555.0, 726.0); largest channel difference 2; histogram {1: 40923, 2: 980}; figure streams ['Im2=identical']
-page 6: 43957 px differ; bbox (pt) (57.0, 50.0, 555.0, 729.0); largest channel difference 2; histogram {1: 43208, 2: 749}; figure streams ['Im3=identical']
-page 7: 38755 px differ; bbox (pt) (57.0, 50.0, 555.0, 726.0); largest channel difference 2; histogram {1: 38406, 2: 349}; figure streams ['Im4=identical', 'M0=identical', 'M1=identical', 'M2=identical']
-page 8: 41913 px differ; bbox (pt) (57.0, 50.0, 555.0, 724.0); largest channel difference 2; histogram {1: 41238, 2: 675}; figure streams ['Im5=identical']
+page 1: identical; figure streams all 0 identical (multiset of SHA-256)
+page 2: identical; figure streams all 0 identical (multiset of SHA-256)
+page 3: identical; figure streams all 0 identical (multiset of SHA-256)
+page 4: 42839 px differ; bbox (pt) (57.0, 50.0, 555.0, 726.0); largest channel difference 2; histogram {1: 42329, 2: 510}; figure streams all 1 identical (multiset of SHA-256)
+page 5: 41903 px differ; bbox (pt) (57.0, 50.0, 555.0, 726.0); largest channel difference 2; histogram {1: 40923, 2: 980}; figure streams all 1 identical (multiset of SHA-256)
+page 6: 43957 px differ; bbox (pt) (57.0, 50.0, 555.0, 729.0); largest channel difference 2; histogram {1: 43208, 2: 749}; figure streams all 1 identical (multiset of SHA-256)
+page 7: 38755 px differ; bbox (pt) (57.0, 50.0, 555.0, 726.0); largest channel difference 2; histogram {1: 38406, 2: 349}; figure streams all 4 identical (multiset of SHA-256)
+page 8: 41913 px differ; bbox (pt) (57.0, 50.0, 555.0, 724.0); largest channel difference 2; histogram {1: 41238, 2: 675}; figure streams all 1 identical (multiset of SHA-256)

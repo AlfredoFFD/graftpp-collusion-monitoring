@@ -35,13 +35,15 @@ for pno in pages:
                 deltas[max(abs(sa[k] - sb[k]), abs(sa[k + 1] - sb[k + 1]), abs(sa[k + 2] - sb[k + 2]))] += 1
                 xs.append(x)
                 ys.append(y)
-    xa = {x[1]: x[0] for x in A[pno - 1].get_xobjects()}
-    xb = {x[1]: x[0] for x in B[pno - 1].get_xobjects()}
-    figs = []
-    for name in sorted(set(xa) & set(xb)):
-        ha = hashlib.sha256(A.xref_stream(xa[name]) or b"").hexdigest()
-        hb = hashlib.sha256(B.xref_stream(xb[name]) or b"").hexdigest()
-        figs.append(f"{name}={'identical' if ha == hb else 'different'}")
+    # Every XObject the page uses, nested ones included, keyed by object number (xref), never by its local resource
+    # name, which can repeat across forms. The two files are compared as multisets of stream hashes.
+    ha = Counter(hashlib.sha256(A.xref_stream(x[0]) or b"").hexdigest() for x in A[pno - 1].get_xobjects())
+    hb = Counter(hashlib.sha256(B.xref_stream(x[0]) or b"").hexdigest() for x in B[pno - 1].get_xobjects())
+    n_a, n_b = sum(ha.values()), sum(hb.values())
+    if ha == hb:
+        figs = f"all {n_a} identical (multiset of SHA-256)"
+    else:
+        figs = f"DIFFERENT: A has {n_a}, B has {n_b}; {sum((ha - hb).values())} in A have no identical stream in B"
     if not xs:
         print(f"page {pno}: identical; figure streams {figs}")
         continue
